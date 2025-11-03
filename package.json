@@ -1,5 +1,5 @@
 {
-  "name": "alibabacloud-fc-mcp-server",
+  "name": "@iflow-mcp/alibabacloud-fc-mcp-server",
   "type": "module",
   "version": "1.0.8",
   "main": "index.js",
